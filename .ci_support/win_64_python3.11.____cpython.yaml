@@ -22,5 +22,7 @@ qt_main:
 - '5.15'
 target_platform:
 - win-64
+vtk:
+- 9.7.2
 zlib:
 - '1'
